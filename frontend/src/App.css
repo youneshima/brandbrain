@@ -1,0 +1,126 @@
+.app {
+    min-height: 100vh;
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-body);
+}
+
+.app-header {
+    background-color: var(--background);
+    padding: 2rem;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+}
+
+.app-header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: var(--primary);
+    /* Optional: keeping the gradient if it fits "vibrant" or just using brand primary */
+    background: linear-gradient(45deg, var(--primary), oklch(0.6 0.118 184.704));
+    /* using Primary + Chart-2 for gradient */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: var(--font-display);
+}
+
+.app-header p {
+    color: var(--muted-foreground);
+    margin-top: 0.5rem;
+}
+
+.app-main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.brand-status {
+    background-color: var(--card);
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid var(--border);
+}
+
+.status-info {
+    display: flex;
+    gap: 2rem;
+    font-size: 1.1rem;
+    color: var(--foreground);
+}
+
+.finalize-btn {
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.finalize-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.finalize-btn:hover:not(:disabled) {
+    opacity: 0.9;
+}
+
+.app-grid {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.upload-section,
+.chat-section {
+    background-color: var(--card);
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    overflow: hidden;
+}
+
+/* Override sections to have card/popover feel */
+.upload-section {
+    background-color: var(--card);
+}
+
+.chat-section {
+    background-color: var(--card);
+}
+
+.error-banner {
+    background-color: var(--destructive);
+    color: var(--primary-foreground);
+    padding: 1rem;
+    border-radius: var(--radius);
+    margin-bottom: 2rem;
+}
+
+.soul-preview {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background-color: var(--muted);
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+}
+
+.soul-preview h4 {
+    margin-top: 0;
+    color: var(--primary);
+    font-family: var(--font-display);
+}
+
+@media (max-width: 900px) {
+    .app-grid {
+        grid-template-columns: 1fr;
+    }
+}

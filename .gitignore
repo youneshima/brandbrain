@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env
+*.log
+
+# Testing
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Debug/Temp files
+docs_dump.txt
+final_verify.txt
+result.txt
+variant_result.txt
+verify_output.txt
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

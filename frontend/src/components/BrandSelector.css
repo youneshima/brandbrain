@@ -1,0 +1,92 @@
+.brand-selector {
+    padding: 1rem;
+    background-color: var(--muted);
+    border-radius: var(--radius);
+    margin-bottom: 2rem;
+    border: 1px solid var(--border);
+}
+
+.current-brand {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.5rem;
+}
+
+.brand-icon {
+    display: flex;
+    /* alignment for svgs */
+}
+
+.brand-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-info strong {
+    font-size: 1.2rem;
+    color: var(--foreground);
+}
+
+.brand-info small {
+    color: var(--muted-foreground);
+    font-family: monospace;
+}
+
+.change-brand-btn {
+    padding: 0.5rem 1rem;
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--muted-foreground);
+    border-radius: calc(var(--radius) - 2px);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.change-brand-btn:hover {
+    background-color: var(--background);
+    color: var(--foreground);
+    border-color: var(--foreground);
+}
+
+.create-brand-form {
+    display: flex;
+    gap: 1rem;
+}
+
+.create-brand-form input {
+    flex: 1;
+    padding: 0.8rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background-color: var(--background);
+    color: var(--foreground);
+    outline: none;
+    font-family: var(--font-body);
+}
+
+.create-brand-form input:focus {
+    border-color: var(--primary);
+}
+
+.create-brand-form button {
+    padding: 0.8rem 1.5rem;
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.create-brand-form button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.error {
+    color: var(--destructive);
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+}
